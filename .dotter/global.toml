@@ -111,3 +111,4 @@ net_adapter = "WiFi"
 
 [wezterm.files]
 "config/wezterm/config.lua" = "~/.wezterm.lua"
+"config/wezterm/.terminfo" = {target="~/.terminfo", type="symbolic", recurse=false}
